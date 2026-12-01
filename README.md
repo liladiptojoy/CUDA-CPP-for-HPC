@@ -90,22 +90,6 @@ covering fundamental to advanced GPU programming concepts.
 
 ---
 
-## Practice Framework
-
-| Category | Details |
-| :--- | :--- |
-| Programming Language | CUDA C++ |
-| C++ Standard | C++17 |
-| Target Programs | 1,523 |
-| Planned Notebooks | 16 |
-| Programs per Notebook | Up to 100 |
-| Computing Platform | NVIDIA GPU |
-| Development Environment | Google Colab |
-| Learning Approach | Hands-on Implementation |
-| Long-Term Focus | Computational Materials Science |
-
----
-
 ## Practice Notebooks
 
 The programming exercises are organized into Google Colab
@@ -133,9 +117,23 @@ published upon completion of its corresponding practice set.
 New notebooks will be added progressively throughout
 the learning journey.
 
-[![Browse Notebooks](https://img.shields.io/badge/Browse-Practice_Notebooks-181717?style=for-the-badge&logo=github)](https://github.com/liladiptojoy/CUDA-CPP-for-HPC/tree/main)
+---
+## Practice Framework
+
+| Category | Details |
+| :--- | :--- |
+| Programming Language | CUDA C++ |
+| C++ Standard | C++17 |
+| Target Programs | 1,523 |
+| Planned Notebooks | 16 |
+| Programs per Notebook | Up to 100 |
+| Computing Platform | NVIDIA GPU |
+| Development Environment | Google Colab |
+| Learning Approach | Hands-on Implementation |
+| Long-Term Focus | Computational Materials Science |
 
 ---
+
 
 ## Technologies and Tools
 
@@ -151,30 +149,6 @@ the learning journey.
 | Linux | Scientific computing environment |
 | Git | Version control |
 | GitHub | Code hosting and documentation |
-
----
-
-## Practice Methodology
-
-    Conceptual Understanding
-              |
-              v
-    CUDA C++ Implementation
-              |
-              v
-          Compilation
-              |
-              v
-         GPU Execution
-              |
-              v
-    Debugging and Verification
-              |
-              v
-     Performance Understanding
-              |
-              v
-       GitHub Publication
 
 ---
 
