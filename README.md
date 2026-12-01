@@ -114,25 +114,27 @@ notebooks using a consistent numerical naming convention.
 Each notebook contains up to 100 CUDA C++ programs and is
 published upon completion of its corresponding practice set.
 
-### Notebook Naming Convention
-
-    CUDA_CPP_0001-0100.ipynb
-    CUDA_CPP_0101-0200.ipynb
-    CUDA_CPP_0201-0300.ipynb
-    ...
+### Accessing the Notebooks
 
 ### Accessing the Notebooks
 
-[![Browse Notebooks](https://img.shields.io/badge/Browse-Practice_Notebooks-181717?style=for-the-badge&logo=github)](https://github.com/liladiptojoy/CUDA-CPP-for-HPC/tree/main)
+| Notebook | Program Range | Google Colab |
+| :---: | :---: | :---: |
+| 01 | 0001–0100 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/liladiptojoy/CUDA-CPP-for-HPC/blob/main/CUDA_CPP_0001-0100.ipynb) |
 
-1. Browse the published notebooks in this repository.
-2. Select the desired `.ipynb` file.
-3. Click the **Open in Colab** button within the notebook.
-4. Select a compatible NVIDIA GPU runtime.
+### How to Run the Programs
+
+1. Select a notebook from the table above.
+2. Click the **Open in Colab** button.
+3. Navigate to **Runtime → Change runtime type**.
+4. Select an available NVIDIA GPU as the hardware accelerator.
 5. Compile and execute the CUDA C++ programs.
+6. Explore the outputs and verify the results.
 
 New notebooks will be added progressively throughout
 the learning journey.
+
+[![Browse Notebooks](https://img.shields.io/badge/Browse-Practice_Notebooks-181717?style=for-the-badge&logo=github)](https://github.com/liladiptojoy/CUDA-CPP-for-HPC/tree/main)
 
 ---
 
