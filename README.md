@@ -114,13 +114,12 @@ notebooks using a consistent numerical naming convention.
 Each notebook contains up to 100 CUDA C++ programs and is
 published upon completion of its corresponding practice set.
 
-### Accessing the Notebooks
 
 ### Accessing the Notebooks
 
 | Notebook | Program Range | Google Colab |
 | :---: | :---: | :---: |
-| 01 | 0001–0100 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/liladiptojoy/CUDA-CPP-for-HPC/blob/main/CUDA_CPP_0001-0100.ipynb) |
+| 01 | 0001–0100 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/liladiptojoy/CUDA-CPP-for-HPC/blob/main/CUDA_CPP_0001_0100.ipynb) |
 
 ### How to Run the Programs
 
