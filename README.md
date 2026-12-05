@@ -167,22 +167,35 @@ Particular areas of research interest include:
 The present study focuses on general-purpose parallel computing and numerical implementation. Materials-specific simulation algorithms and computational discovery frameworks represent subsequent areas of investigation.
 
 ---
-
 ## Complementary Study in Scientific Machine Learning
 
-In parallel with this computational study, I am investigating the mathematical foundations, algorithmic implementations, and numerical properties of general-purpose machine learning and deep learning frameworks through an integrated, project-based computational workflow.
+In parallel with this study, I am pursuing a systematic, independent,
+project-based investigation of computational methods at the intersection
+of materials science, scientific computing, and artificial intelligence.
 
-**Related repository:**
+Building upon my existing computational foundation, the study encompasses
+a structured sequence of 51 scientific libraries and frameworks, with
+emphasis on mathematical formulations, algorithmic implementation,
+numerical verification, and cross-framework integration.
 
-[AI Foundations for Computational Materials Science](https://github.com/liladiptojoy/AI-Foundations-for-Computational-Materials-Science)
+**Related Repository:**
 
-The complementary study focuses on:
+[AI and Computational Methods for Materials Science](https://github.com/liladiptojoy/AI-and-Computational-Methods-for-Materials-Science)
 
-**Scikit-learn · XGBoost · LightGBM · SHAP · PyTorch · PyTorch Geometric · DGL**
+The complementary study encompasses:
 
-Together, these studies address two complementary dimensions of computational method development: the mathematical and algorithmic foundations of data-driven modeling, and the efficient numerical implementation of computational methods.
+- Scientific Computing and Machine Learning
+- Atomistic Modeling and Materials Informatics
+- Graph Representation Learning and Equivariant Neural Networks
+- Uncertainty Quantification and Bayesian Optimization
+- Machine Learning Interatomic Potentials
+- Scientific Foundation Models and Research Automation
 
----
+Together, these studies address two complementary dimensions of
+computational method development: the mathematical and algorithmic
+foundations of scientific learning, and the efficient, hardware-aware
+implementation of numerical computation for computational materials
+research.
 
 ## Technical References
 
