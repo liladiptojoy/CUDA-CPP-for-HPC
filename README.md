@@ -1,9 +1,9 @@
 <h1 align="center">
-CUDA C++ for High-Performance Computing
+  CUDA C++ for High-Performance Computing
 </h1>
 
 <h3 align="center">
-Parallel Algorithms, Numerical Computation, and High-Performance Scientific Computing
+  Parallel Algorithms · Numerical Methods · GPU-Accelerated Scientific Computing
 </h3>
 
 <p align="center">
@@ -20,182 +20,166 @@ Parallel Algorithms, Numerical Computation, and High-Performance Scientific Comp
 </p>
 
 <p align="center">
-  Parallel Computing · Numerical Methods · Algorithmic Efficiency · Computational Materials Science
+  <img src="https://img.shields.io/badge/Status-Active_Complementary_Study-0078D4?style=flat-square" />
+</p>
+
+<p align="center">
+  <a href="#overview">Overview</a> ·
+  <a href="#computational-notebooks">Notebooks</a> ·
+  <a href="#computational-scope">Scope</a> ·
+  <a href="#computational-methodology">Methodology</a> ·
+  <a href="#execution-environment">Execution</a> ·
+  <a href="#research-context">Research Context</a>
 </p>
 
 ---
 
 ## Overview
 
-This repository documents an independent computational study of CUDA C++, parallel algorithms, and numerical computation undertaken as preparation for research in high-performance scientific computing and computational materials science.
+This repository documents a self-directed study of CUDA C++,
+parallel algorithms, and GPU-accelerated numerical computation
+as preparation for research in high-performance computing
+and computational materials science.
 
-My academic background in Materials Science and Engineering at the University of Rajshahi, together with two years of experimental research in materials synthesis and characterization, motivates my interest in computational methods for understanding materials behavior and structure–property relationships.
+The objective is to develop an understanding of how mathematical
+formulations and algorithmic structures translate into
+correct, efficient, and hardware-aware computational implementations.
 
-Building upon prior experience in C++, Python, scientific computing, and algorithmic problem-solving, I am investigating the principles that govern parallel execution, memory organization, numerical computation, and hardware-aware algorithm implementation.
+The emphasis is on understanding the relationship between
+algorithm design, numerical behavior, GPU architecture,
+and computational performance rather than learning
+programming syntax in isolation.
 
-The central objective is to understand how mathematical formulations and algorithmic structures translate into efficient numerical implementations, with particular attention to computational correctness, numerical accuracy, memory access patterns, and parallel performance.
-
-This study complements my work in machine learning and graph representation learning, establishing foundations for computational method development in materials science.
+> Mathematical Reasoning → Algorithm Design →
+> Parallel Implementation → Numerical Verification →
+> Performance Analysis
 
 ---
 
 ## Computational Notebooks
 
+The computational implementations are organized into
+sequential notebook series, each designed to accommodate
+100 numbered programs.
+
+Each series is developed progressively, with subsequent notebooks
+introduced as the study advances.
+
 | Notebook | Implementation Series | Google Colab |
 |:---:|:---|:---:|
 | 01 | CUDA C++ — 0001–0100 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/liladiptojoy/CUDA-CPP-for-HPC/blob/main/CUDA_CPP_0001_0100.ipynb) |
 
-The notebooks are organized as a progressive computational study, extending from CUDA programming fundamentals toward parallel numerical algorithms, computational optimization, tensor operations, and accelerator-based scientific computation.
+<!--
+Additional notebook series will be added here as they are introduced.
+-->
 
-Implementations are documented and published progressively.
-
-### Execution and Computational Environment
-
-1. Open the notebook using the **Open in Colab** button.
-2. Navigate to **Runtime → Change runtime type**.
-3. Select an available NVIDIA GPU, such as the T4, as the hardware accelerator.
-4. Verify the computational environment using `nvidia-smi` and `nvcc --version`.
-5. Follow the compilation and execution instructions provided within the notebook.
-6. Examine the computational outputs and perform numerical verification where applicable.
-
-The implementations use CUDA C++ and the NVIDIA CUDA programming environment. Execution behavior and performance depend on the available GPU architecture, CUDA Toolkit version, compilation configuration, and problem characteristics.
+The notebooks serve as the primary record of computational
+development, including source code, implementation notes,
+compilation commands, execution outputs, and verification
+procedures where applicable.
 
 ---
 
-## Mathematical and Computational Scope
+## Computational Scope
 
-The study is organized around six interconnected computational domains, addressing the relationship between algorithm design, numerical computation, parallel execution, and computational performance.
+The study encompasses the computational principles underlying
+parallel numerical methods and GPU-accelerated scientific applications.
 
-| Computational Domain | Scope of Study |
+| Computational Domain | Scope |
 |:---|:---|
-| **Parallel Execution and Memory Architecture** | CUDA execution models, thread organization, kernel implementation, memory hierarchies, and data movement |
-| **Numerical Linear Algebra and Parallel Algorithms** | Vector and matrix computation, parallel numerical operations, algorithm decomposition, and computational complexity |
-| **Computational Optimization and Concurrency** | Memory access efficiency, synchronization, concurrent execution, resource utilization, and performance optimization |
-| **CUDA Programming and Computational Engineering** | Host–device interaction, runtime interfaces, modular implementation, error handling, and computational reliability |
-| **Tensor Computation and Neural Network Operations** | Multidimensional data representation, tensor operations, and computational primitives underlying deep learning |
-| **High-Performance Computing and Accelerators** | Hardware-aware numerical computation, computational scalability, and accelerator-based scientific applications |
+| **GPU Architecture & Parallel Execution** | SIMT execution, thread hierarchy, warps, kernel organization, and scheduling |
+| **Memory Architecture & Data Movement** | Memory hierarchy, access patterns, locality, and host–device interaction |
+| **Parallel Algorithms & Numerical Methods** | Algorithm decomposition, reductions, numerical operations, and linear algebra |
+| **Performance & Computational Optimization** | Synchronization, concurrency, memory efficiency, profiling, and resource utilization |
+| **Tensor Computation & Scientific Machine Learning** | GPU-based computational primitives underlying machine learning and numerical models |
+| **High-Performance Scientific Computing** | Hardware-aware algorithm implementation, computational scalability, and numerical reliability |
 
-The emphasis extends beyond programming syntax to the computational principles governing algorithmic correctness, numerical behavior, and efficient utilization of parallel hardware.
+These domains define the intended scope of the study
+rather than a claim of completed implementations.
 
 ---
 
 ## Computational Methodology
 
-The study follows an implementation-oriented approach that connects mathematical reasoning with parallel algorithm development.
+The study follows an implementation-oriented approach
+guided by the following principles:
 
-| Methodological Component | Computational Purpose |
+- **Mathematical Understanding:** Identify the mathematical structure and computational requirements of a problem.
+- **Algorithmic Reasoning:** Examine dependencies, computational complexity, and opportunities for parallelism.
+- **Parallel Implementation:** Translate computational methods into hardware-aware CUDA C++ implementations.
+- **Numerical Verification:** Compare computational results with analytical solutions, expected outputs, or reference implementations where applicable.
+- **Performance Evaluation:** Investigate execution time, memory behavior, numerical accuracy, and computational efficiency.
+- **Reproducibility:** Document implementation details, hardware and software configurations, and computational results.
+
+Correctness takes precedence over optimization.
+Performance improvements are evaluated through measurement
+rather than assumed from parallel execution alone.
+
+---
+
+## Execution Environment
+
+| Component | Technology |
 |:---|:---|
-| Problem formulation | Identify computational requirements and mathematical structure |
-| Algorithmic analysis | Examine dependencies, computational complexity, and opportunities for parallelism |
-| Parallel decomposition | Translate computational problems into concurrent operations |
-| CUDA C++ implementation | Express numerical and algorithmic methods through parallel kernels |
-| Memory organization | Investigate data representation, locality, and memory access behavior |
-| Numerical verification | Examine computational correctness against reference results |
-| Performance assessment | Investigate execution time, data movement, and resource utilization |
-| Implementation refinement | Evaluate opportunities for numerical and computational improvement |
+| Programming | CUDA C++, Modern C++ |
+| Compiler | NVIDIA CUDA Compiler (NVCC) |
+| Runtime | NVIDIA CUDA Runtime API |
+| Hardware | NVIDIA GPUs |
+| Computing Environment | Google Colab, Jupyter, Linux |
+| Version Control | Git and GitHub |
 
-These components guide the development of the implementations, with the depth of analysis determined by the computational problem under investigation.
+### Running the Notebooks
 
----
+1. Open a notebook using its **Open in Colab** button.
+2. Navigate to **Runtime → Change runtime type**.
+3. Select an available NVIDIA GPU.
+4. Inspect the computational environment:
 
-## Numerical Verification and Performance Analysis
+```bash
+nvidia-smi
+nvcc --version
+```
 
-Scientific computing requires attention to numerical reliability as well as computational performance.
+5. Follow the compilation and execution instructions
+   provided within the notebook.
 
-Where applicable, the implementations are intended to incorporate:
-
-- Comparison with analytical solutions or CPU reference implementations.
-- Assessment of floating-point precision and numerical error.
-- Verification of parallel execution and synchronization behavior.
-- Analysis of computational complexity and memory access patterns.
-- Measurement of kernel execution time and data transfer overhead.
-- Investigation of performance sensitivity to problem size and execution configuration.
-- Documentation of hardware and software conditions for comparative experiments.
-
-Performance evaluation is treated as a methodological investigation rather than an assumption that parallel execution necessarily produces superior performance.
-
-The objective is to understand the trade-offs among numerical accuracy, algorithmic complexity, memory behavior, and computational efficiency.
+Computational results and performance measurements
+are interpreted within the limitations of the available
+GPU architecture, software environment, numerical precision,
+and execution configuration.
 
 ---
 
-## Computational Technologies
+## Research Context
 
-| Technology | Computational Role |
-|:---|:---|
-| **CUDA C++** | Parallel numerical and algorithmic implementation |
-| **Modern C++** | Algorithm development, data representation, and systems-level programming |
-| **CUDA Runtime API** | Device execution, memory management, and synchronization |
-| **NVCC** | Compilation of CUDA C++ programs |
-| **NVIDIA GPU Architecture** | Parallel execution and hardware-aware computation |
-| **Google Colab and Jupyter** | Interactive computational experimentation and documentation |
-| **Linux** | Scientific computing and development environment |
-| **Git and GitHub** | Version control and computational documentation |
+My broader research interests lie at the intersection of
+computational materials science, scientific machine learning,
+and high-performance computing.
 
----
+This study develops computational foundations relevant to
+atomistic modeling, numerical simulation, geometric deep learning,
+and machine learning interatomic potentials.
 
-## Reproducibility and Computational Integrity
+The long-term objective is to develop the computational
+understanding required to investigate efficient and reliable
+methods for scientific modeling and materials research.
 
-The computational workflow emphasizes transparent implementation, numerical verification, and consistent experimental documentation.
+The present repository focuses on general-purpose parallel
+computation as preparation for future materials-specific applications.
 
-The notebooks are organized to preserve source code, compilation instructions, execution configurations, computational outputs, and explanatory material.
+### Complementary Computational Studies
 
-For quantitative performance comparisons, the methodological objectives include documenting the GPU model, software environment, numerical precision, problem dimensions, synchronization requirements, and timing procedure.
+| Repository | Research and Learning Focus | Status |
+|:---|:---|:---:|
+| [Deep-ML](https://github.com/liladiptojoy/deep-ml) | Mathematical foundations, algorithmic reasoning, and independent problem-solving | ![Primary](https://img.shields.io/badge/Active-Primary_Focus-2EA44F?style=flat-square) |
+| **CUDA C++ for HPC** | Parallel algorithms, GPU architecture, and hardware-aware numerical computation | ![Complementary](https://img.shields.io/badge/Active-Complementary_Study-0078D4?style=flat-square) |
+| [AI and Computational Methods for Materials Science](https://github.com/liladiptojoy/AI-and-Computational-Methods-for-Materials-Science) | Scientific computing, materials informatics, and computational applications | ![Paused](https://img.shields.io/badge/Temporarily-Paused-E67E22?style=flat-square) |
 
-Numerical and performance results are interpreted within the limitations of their respective computational environments.
-
----
-
-## Research Direction
-
-My broader research interest lies at the intersection of computational materials science, numerical methods, scientific machine learning, and high-performance computing.
-
-The long-term objective is to investigate computational approaches that integrate atomistic representations, physics-based simulation data, graph-based learning, and efficient numerical algorithms for materials modeling and autonomous materials discovery.
-
-Particular areas of research interest include:
-
-- Computational Materials Science and Materials Informatics
-- Parallel Numerical Algorithms
-- High-Performance Scientific Computing
-- Atomistic Modeling and Simulation
-- Density Functional Theory and Molecular Dynamics Data Integration
-- Scientific Machine Learning
-- Atomistic and Crystal Graph Representation Learning
-- Data-Driven Structure–Property Relationships
-- Computational Method and Scientific Software Development
-- Autonomous Materials Discovery
-
-The present study focuses on general-purpose parallel computing and numerical implementation. Materials-specific simulation algorithms and computational discovery frameworks represent subsequent areas of investigation.
+For my academic background, research motivation,
+and broader computational learning strategy,
+see my [GitHub Research Profile](https://github.com/liladiptojoy).
 
 ---
-## Complementary Study in Scientific Machine Learning
-
-In parallel with this study, I am pursuing a systematic, independent,
-project-based investigation of computational methods at the intersection
-of materials science, scientific computing, and artificial intelligence.
-
-Building upon my existing computational foundation, the study encompasses
-a structured sequence of 51 scientific libraries and frameworks, with
-emphasis on mathematical formulations, algorithmic implementation,
-numerical verification, and cross-framework integration.
-
-**Related Repository:**
-
-[AI and Computational Methods for Materials Science](https://github.com/liladiptojoy/AI-and-Computational-Methods-for-Materials-Science)
-
-The complementary study encompasses:
-
-- Scientific Computing and Machine Learning
-- Atomistic Modeling and Materials Informatics
-- Graph Representation Learning and Equivariant Neural Networks
-- Uncertainty Quantification and Bayesian Optimization
-- Machine Learning Interatomic Potentials
-- Scientific Foundation Models and Research Automation
-
-Together, these studies address two complementary dimensions of
-computational method development: the mathematical and algorithmic
-foundations of scientific learning, and the efficient, hardware-aware
-implementation of numerical computation for computational materials
-research.
 
 ## Technical References
 
@@ -209,16 +193,35 @@ research.
 
 ## Project Scope
 
-This repository represents an ongoing independent computational study focused on developing algorithmic understanding, numerical implementation capabilities, and methodological preparation for research in computational materials science.
+This repository represents an ongoing independent computational
+study, not a completed scientific software framework.
 
-It does not claim novel parallel algorithms, validated materials simulations, or a completed scientific software framework.
+Its purpose is to develop the algorithmic understanding,
+numerical implementation skills, and computational judgment
+required for future scientific research.
 
-Third-party implementations and learning resources remain subject to their respective attribution and licensing requirements.
+Third-party resources and implementations remain subject
+to their respective attribution and licensing requirements.
 
 ---
 
 <p align="center">
+  <b>LILA DIPTO JOY</b>
+  <br>
   <i>
-    Parallel Algorithms · Numerical Methods · Scientific Machine Learning · Computational Materials Science
+    Computational Materials Science · Scientific Machine Learning ·
+    High-Performance Computing
   </i>
+</p>
+
+<p align="center">
+  <a href="https://github.com/liladiptojoy">
+    <img src="https://img.shields.io/badge/GitHub-Research_Portfolio-181717?style=flat-square&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/liladiptojoy/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
+  </a>
+  <a href="https://orcid.org/0009-0009-7508-4599">
+    <img src="https://img.shields.io/badge/ORCID-Academic_Profile-A6CE39?style=flat-square&logo=orcid&logoColor=white" />
+  </a>
 </p>
