@@ -167,13 +167,14 @@ methods for scientific modeling and materials research.
 The present repository focuses on general-purpose parallel
 computation as preparation for future materials-specific applications.
 
-### Complementary Computational Studies
+### Related Computational Studies
 
-| Repository | Research and Learning Focus | Status |
+| Study | Research and Learning Focus | Status |
 |:---|:---|:---:|
 | [Deep-ML](https://github.com/liladiptojoy/deep-ml) | Mathematical foundations, algorithmic reasoning, and independent problem-solving | ![Primary](https://img.shields.io/badge/Active-Primary_Focus-2EA44F?style=flat-square) |
 | **CUDA C++ for HPC** | Parallel algorithms, GPU architecture, and hardware-aware numerical computation | ![Complementary](https://img.shields.io/badge/Active-Complementary_Study-0078D4?style=flat-square) |
-| [AI and Computational Methods for Materials Science](https://github.com/liladiptojoy/AI-and-Computational-Methods-for-Materials-Science) | Scientific computing, materials informatics, and computational applications | ![Paused](https://img.shields.io/badge/Temporarily-Paused-E67E22?style=flat-square) |
+| [AI and Computational Methods for Materials Science](https://github.com/liladiptojoy/AI-and-Computational-Methods-for-Materials-Science) | Scientific computing, materials informatics, and computational applications | ![Complementary](https://img.shields.io/badge/Active-Complementary_Study-0078D4?style=flat-square) |
+| [LeetCode](https://leetcode.com/u/liladiptojoy/) | Data structures, algorithms, and computational complexity | ![Complementary](https://img.shields.io/badge/Active-Complementary_Study-0078D4?style=flat-square) |
 
 For my academic background, research motivation,
 and broader computational learning strategy,
